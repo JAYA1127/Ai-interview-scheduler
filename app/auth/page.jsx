@@ -8,15 +8,18 @@ function Login() {
   //used to sign in with google 
   const signInWithGoogle=async()=>{
     const {error}=await supabase.auth.signInWithOAuth({
-      provider:'google'
-    })
+      provider:'google',
+      options: {
+        redirectTo: `${window.location.origin}/dashboard`,
+      },
+    });
     if(error){
       console.log('Error:',error.message)
     }
   }
   return (
-    <div className="flex flex-col items-center justify-center h-screen px-4 gap-6"> 
-      <div className='flex flex-col items-center border rounded-2xl p-8'>
+    <div className=" bg-secondary flex flex-col items-center justify-center h-screen px-4 gap-6"> 
+      <div className=' bg-blue-200 flex flex-col items-center border rounded-2xl p-8'>
         <Image src={'/logo.png'} 
         alt='logo' 
         width={150}

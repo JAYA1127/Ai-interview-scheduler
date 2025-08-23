@@ -7,7 +7,7 @@ function Dashboard() {
   return (
     <div>
       {/*<WelcomeContainer/> */}
-      <h2 className='my-3 font-bold text-xl'> Dashboard</h2>
+      <h2 className='my-0 font-bold text-xl'> Dashboard</h2>
       <CreateOptions/>
 
       <LatestInterviewsList/>
